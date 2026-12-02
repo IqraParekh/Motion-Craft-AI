@@ -1,0 +1,6 @@
+{
+  "name": "MotionCraft AI",
+  "description": "AI-powered short-form video editor and kinetic typography studio with voice-over synchronization, reference style analysis, brand kit enforcement, and real-time canvas rendering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
